@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Block Height</string>
+    <string name="settings">Settings</string>
+    <string name="widget_desc">Current Bitcoin block height from your node</string>
+    <string name="widget_glance_desc">Block height as a line under the date, sized to match</string>
+</resources>

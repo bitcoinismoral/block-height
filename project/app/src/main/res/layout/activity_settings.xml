@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electrum server host (.onion supported)" />
+
+        <EditText
+            android:id="@+id/host"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="abc…xyz.onion"
+            android:importantForAutofill="no"
+            android:inputType="textUri" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Port" />
+
+        <EditText
+            android:id="@+id/port"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="50001 (TCP) / 50002 (SSL)"
+            android:importantForAutofill="no"
+            android:inputType="number" />
+
+        <CheckBox
+            android:id="@+id/ssl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Use SSL/TLS" />
+
+        <CheckBox
+            android:id="@+id/tor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Route through Tor (built-in)" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Tips: .onion hosts always use Tor. Most onion Electrum servers use plain TCP on port 50001 (Tor already encrypts). You can also paste host:port:s or host:port:t. Self-signed certificates are trusted on first use and then pinned."
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Always-on display"
+            android:textStyle="bold" />
+
+        <CheckBox
+            android:id="@+id/live"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Show height in status bar &amp; lock screen (stays connected in the background)" />
+
+        <CheckBox
+            android:id="@+id/full_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Status bar: full height in two small rows (default: last 3 digits, large)" />
+
+        <Button
+            android:id="@+id/battery"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Allow unrestricted battery use" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Needed so the connection stays up while the phone sleeps. Add the home-screen widget by long-pressing your home screen → Widgets → Block Height."
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Home-screen widget"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/add_glance"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add height line under the date" />
+
+        <Button
+            android:id="@+id/add_card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add card widget" />
+
+        <TextView
+            android:id="@+id/g_size_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Text size" />
+
+        <SeekBar
+            android:id="@+id/g_size"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="36" />
+
+        <CheckBox
+            android:id="@+id/g_center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Center the line" />
+
+        <CheckBox
+            android:id="@+id/g_orange"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bitcoin-orange number (default: white like the date)" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Place the line directly under the date at the top of your home screen and drag its edges to fill the row. Adjust the size until it matches the date; changes apply instantly."
+            android:textColor="?android:attr/textColorSecondary"
+            android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/pin_info"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="monospace"
+            android:textSize="12sp" />
+
+        <Button
+            android:id="@+id/reset_pin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reset pinned certificate" />
+
+        <Button
+            android:id="@+id/use_default"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Use public default server" />
+
+        <Button
+            android:id="@+id/save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Save &amp; connect" />
+    </LinearLayout>
+</ScrollView>

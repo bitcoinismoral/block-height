@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Transparent, wallpaper-style line meant to sit under the home-screen date, at the same size -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/g_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_vertical|start"
+    android:orientation="horizontal"
+    android:paddingHorizontal="8dp">
+
+    <ImageView
+        android:id="@+id/g_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="Bitcoin block"
+        android:src="@drawable/ic_stat" />
+
+    <TextView
+        android:id="@+id/g_height"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:fontFamily="sans-serif"
+        android:includeFontPadding="false"
+        android:shadowColor="#80000000"
+        android:shadowDy="1"
+        android:shadowRadius="4"
+        android:singleLine="true"
+        android:text="—"
+        android:textColor="#FFFFFFFF"
+        android:textSize="24sp" />
+
+    <Chronometer
+        android:id="@+id/g_age"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:fontFamily="sans-serif"
+        android:shadowColor="#80000000"
+        android:shadowDy="1"
+        android:shadowRadius="4"
+        android:singleLine="true"
+        android:textColor="#D9FFFFFF"
+        android:textSize="14sp" />
+</LinearLayout>

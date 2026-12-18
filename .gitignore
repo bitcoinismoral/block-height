@@ -1,0 +1,19 @@
+# --- never commit: signing key (anyone with it can publish fake updates) ---
+release-key.jks
+release-key.password
+*.jks
+*.keystore
+# --- downloaded toolchain (fetch.sh recreates it) ---
+tools/
+# --- build output / local ---
+*.apk
+*.idsig
+*.aab
+build/
+.gradle/
+local.properties
+*.bak-*
+Claude outputs/
+test/out/
+.DS_Store
+icon-preview.png
